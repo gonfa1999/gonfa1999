@@ -30,6 +30,8 @@ Soy ingeniero de software senior en Indra, donde desarrollo software y diseño h
 ## Proyectos
 
 - **[hand-detection](https://github.com/gonfa1999/hand-detection):** localiza una mano en una nube de puntos RGB-D y estima su pose 3D. Hecho con C++, ROS y PCL. [Vídeo de la demo](https://www.linkedin.com/posts/gonzalo-ferrando-alonso-54b77817a_robaejtica-ros-c-activity-6929749054012723200-CZCA).
+- **[RunEverywhere](https://github.com/gonfa1999/RunEverywhere):** simulador de carreras a pie en cualquier lugar del mundo, con cientos de corredores que tienen su propio ritmo, fondo y estrategia. [Verlo en la web](https://gonfa1999.github.io/RunEverywhere/).
+- **[AppReservas](https://github.com/gonfa1999/AppReservas):** aplicación de reservas para un club de pádel, con calendario de pistas, panel de administración y avisos por correo. Hecha con Next.js, TypeScript y PostgreSQL.
 - **[mis-gastos](https://github.com/gonfa1999/mis-gastos):** web que lee facturas y tickets con OCR en el propio dispositivo, dibuja los gastos en gráficos y mantiene un Excel al día.
 - **[RoadToMaraton](https://github.com/gonfa1999/RoadToMaraton):** plan y seguimiento de las 47 semanas de entrenamiento para la Maratón Elche-Alicante de 2027. [Verlo en la web](https://gonfa1999.github.io/RoadToMaraton/).
 - **[gfa_web](https://github.com/gonfa1999/gfa_web):** mi web personal, en HTML, CSS y JavaScript sin frameworks. Ahí están también los proyectos del grado y del máster.
